@@ -1,0 +1,9 @@
+[
+  { "id": 1, "name": "Margherita Pizza", "price": 5.99 },
+  { "id": 2, "name": "Pepperoni Pizza", "price": 6.99 },
+  { "id": 3, "name": "Veggie Burger", "price": 4.50 },
+  { "id": 4, "name": "Chicken Burger", "price": 5.00 },
+  { "id": 5, "name": "French Fries", "price": 2.50 },
+  { "id": 6, "name": "Coke", "price": 1.50 },
+  { "id": 7, "name": "Orange Juice", "price": 2.00 }
+]

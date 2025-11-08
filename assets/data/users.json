@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Mahadi (Waiter)",
+    "role": "waiter",
+    "email": "waiter@example.com",
+    "password": "123456"
+  },
+  {
+    "id": 2,
+    "name": "Chef Rahim",
+    "role": "chef",
+    "email": "chef@example.com",
+    "password": "123456"
+  },
+  {
+    "id": 3,
+    "name": "Cashier Arif",
+    "role": "cashier",
+    "email": "cashier@example.com",
+    "password": "123456"
+  },
+  {
+    "id": 4,
+    "name": "Alice",
+    "email": "alice@demo.com",
+    "password": "123456",
+    "role": "waiter"
+  },
+  {
+    "id": 5,
+    "name": "Bob",
+    "email": "bob@demo.com",
+    "password": "123456",
+    "role": "chef"
+  },
+  {
+    "id": 6,
+    "name": "Carol",
+    "email": "carol@demo.com",
+    "password": "123456",
+    "role": "cashier"
+  }
+]
